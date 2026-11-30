@@ -1,0 +1,3 @@
+vendor/rapfi/*.data binary
+vendor/rapfi/*.wasm binary
+vendor/rapfi/NETWORKS-LICENSE whitespace=cr-at-eol
