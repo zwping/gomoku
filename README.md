@@ -39,3 +39,7 @@ Rapfi 构建来自 [rapfi-wasm v0.1.0](https://github.com/brianhliou/rapfi-wasm/
 | I | 导入棋局信息 | | |
 
 在文本框或下拉框中操作时，快捷键暂停。按钮也可以通过 Tab 聚焦，再按 Enter 或空格触发。
+
+## 开源协议
+
+本项目自身代码采用 [GPL-3.0](LICENSE) 协议。第三方 Rapfi 引擎及网络权重分别遵循其原有的 [GPL-3.0](vendor/rapfi/LICENSE) 和 [CC0-1.0](vendor/rapfi/NETWORKS-LICENSE) 协议。
